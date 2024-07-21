@@ -24,7 +24,9 @@ STEP 6 :  Click the payload option on  the top, in the payloads settings , using
 STEP 7 : after loading the payloads click the **start attack**button  in order display parameters and analyze the payload injection . 
 
 STEP 8 :  The payload has been successfully injected . 
-Thus payload injection using burpsute has been performed sucessfully.
+
+Thus payload injection using burpsuite has been performed sucessfully.
+
 [BURUPSUITE.docx](https://github.com/user-attachments/files/16325489/BURUPSUITE.docx)
 
  
